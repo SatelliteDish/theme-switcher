@@ -1,0 +1,12 @@
+hooks:
+  - name: rofi
+    template: rofi.template
+    config: rofi.rasi
+  - name: dwm
+    template: dwm.template
+    config: config.yaml
+themes:
+  - name: my_first_theme
+    colors:
+      - name: l_blue
+        value: "#34abeb"
